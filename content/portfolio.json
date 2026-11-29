@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T05:33:04.310Z",
-  "profileVersion": "2026-11-28T05:33:04.310Z",
+  "updatedAt": "2026-11-29T04:40:16.259Z",
+  "profileVersion": "2026-11-29T04:40:16.259Z",
   "profile": {
     "name": "Skanda Chandrashekhar",
     "headline": "dependable systems, AI automation, QA",
@@ -149,7 +149,7 @@
         "url": "https://noctra-pdfconverter.vercel.app",
         "embeddable": true,
         "shot": "/shots/noctra.png",
-        "checkedAt": "2026-11-28T05:33:00.992Z"
+        "checkedAt": "2026-11-29T04:40:11.813Z"
       },
       "stars": 0,
       "private": false
@@ -203,7 +203,7 @@
         "url": "https://dscascai.vercel.app",
         "embeddable": true,
         "shot": "/shots/dscasc-ai.png",
-        "checkedAt": "2026-11-28T05:33:01.122Z"
+        "checkedAt": "2026-11-29T04:40:12.300Z"
       },
       "stars": 0,
       "private": false
@@ -264,7 +264,7 @@
         "url": "https://exam-guardian-management.vercel.app",
         "embeddable": false,
         "shot": "/shots/examguard.png",
-        "checkedAt": "2026-11-28T05:33:02.074Z"
+        "checkedAt": "2026-11-29T04:40:13.349Z"
       },
       "stars": 1,
       "private": false
@@ -313,7 +313,7 @@
         "url": "https://releaselens-psi.vercel.app",
         "embeddable": false,
         "shot": null,
-        "checkedAt": "2026-11-28T05:33:02.238Z"
+        "checkedAt": "2026-11-29T04:40:13.696Z"
       },
       "stars": 0,
       "private": false
@@ -371,7 +371,7 @@
         "url": "https://anomoly-chat.vercel.app",
         "embeddable": false,
         "shot": "/shots/anomoly-chat.png",
-        "checkedAt": "2026-11-28T05:33:02.365Z"
+        "checkedAt": "2026-11-29T04:40:13.928Z"
       },
       "stars": 0,
       "private": false
@@ -429,14 +429,14 @@
       "stack": [],
       "languages": [],
       "createdAt": "2026-11-26T16:47:32Z",
-      "pushedAt": "2026-11-28T05:30:49Z",
+      "pushedAt": "2026-11-29T04:16:57Z",
       "url": "https://github.com/skandachandrashekar335-wq/Link-Me",
       "homepage": "https://github.com/skandachandrashekar335-wq/Link-Me/releases/latest",
       "live": {
         "url": "https://github.com/skandachandrashekar335-wq/Link-Me/releases/latest",
         "embeddable": false,
         "shot": null,
-        "checkedAt": "2026-11-28T05:33:02.860Z"
+        "checkedAt": "2026-11-29T04:40:14.557Z"
       },
       "stars": 0,
       "private": false
@@ -460,7 +460,7 @@
         "url": "https://rent-pilot-nine.vercel.app",
         "embeddable": false,
         "shot": null,
-        "checkedAt": "2026-11-28T05:33:04.162Z"
+        "checkedAt": "2026-11-29T04:40:16.078Z"
       },
       "stars": 0,
       "private": false
@@ -491,7 +491,7 @@
         "url": "https://temporary-repo-pi.vercel.app",
         "embeddable": true,
         "shot": null,
-        "checkedAt": "2026-11-28T05:33:04.309Z"
+        "checkedAt": "2026-11-29T04:40:16.259Z"
       },
       "stars": 0,
       "private": false

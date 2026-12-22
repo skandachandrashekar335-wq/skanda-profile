@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T03:10:22.351Z",
-  "profileVersion": "2026-12-21T03:10:22.351Z",
+  "updatedAt": "2026-12-22T04:54:02.001Z",
+  "profileVersion": "2026-12-22T04:54:02.001Z",
   "profile": {
     "name": "Skanda Chandrashekhar",
     "headline": "dependable systems, AI automation, QA",
@@ -149,7 +149,7 @@
         "url": "https://noctra-pdfconverter.vercel.app",
         "embeddable": true,
         "shot": "/shots/noctra.png",
-        "checkedAt": "2026-12-21T03:10:19.018Z"
+        "checkedAt": "2026-12-22T04:53:57.866Z"
       },
       "stars": 0,
       "private": false
@@ -203,7 +203,7 @@
         "url": "https://dscascai.vercel.app",
         "embeddable": true,
         "shot": "/shots/dscasc-ai.png",
-        "checkedAt": "2026-12-21T03:10:19.219Z"
+        "checkedAt": "2026-12-22T04:53:58.146Z"
       },
       "stars": 0,
       "private": false
@@ -264,7 +264,7 @@
         "url": "https://exam-guardian-management.vercel.app",
         "embeddable": false,
         "shot": "/shots/examguard.png",
-        "checkedAt": "2026-12-21T03:10:20.234Z"
+        "checkedAt": "2026-12-22T04:53:59.137Z"
       },
       "stars": 1,
       "private": false
@@ -313,7 +313,7 @@
         "url": "https://releaselens-psi.vercel.app",
         "embeddable": false,
         "shot": null,
-        "checkedAt": "2026-12-21T03:10:20.534Z"
+        "checkedAt": "2026-12-22T04:53:59.589Z"
       },
       "stars": 0,
       "private": false
@@ -371,7 +371,7 @@
         "url": "https://anomoly-chat.vercel.app",
         "embeddable": false,
         "shot": "/shots/anomoly-chat.png",
-        "checkedAt": "2026-12-21T03:10:20.602Z"
+        "checkedAt": "2026-12-22T04:53:59.762Z"
       },
       "stars": 0,
       "private": false
@@ -418,6 +418,32 @@
       "private": false
     },
     {
+      "slug": "sanjevibe-",
+      "title": "SANJEVIBE-",
+      "tagline": "SanjeVibe — A premium, privacy-first music streaming application powered by YouTube Music through InnerTube. Featuring intelligent AutoMix, synchronized lyrics, offline downloads, professional audio customization, and a warm-industrial interface. Built for Windows, macOS, Android, and iOS.",
+      "category": "Tools",
+      "summary": "SanjeVibe — A premium, privacy-first music streaming application powered by YouTube Music through InnerTube. Featuring intelligent AutoMix, synchronized lyrics, offline downloads, professional audio customization, and a warm-industrial interface. Built for Windows, macOS, Android, and iOS.",
+      "problem": "",
+      "howItWorks": [],
+      "highlights": [],
+      "stack": [
+        "Rust"
+      ],
+      "languages": [
+        {
+          "name": "Rust",
+          "pct": 100
+        }
+      ],
+      "createdAt": "2026-12-21T17:37:19Z",
+      "pushedAt": "2026-12-22T04:34:16Z",
+      "url": "https://github.com/skandachandrashekar335-wq/SANJEVIBE-",
+      "homepage": null,
+      "live": null,
+      "stars": 0,
+      "private": false
+    },
+    {
       "slug": "link-me",
       "title": "Link-Me",
       "tagline": "Zero-cloud, end-to-end encrypted Android-to-macOS continuity bridge with Bluetooth-first transport, Wi-Fi mTLS 1.3 turbo mode, QR pairing, clipboard sync, file beaming, and media controls.",
@@ -436,7 +462,7 @@
         "url": "https://github.com/skandachandrashekar335-wq/Link-Me/releases/latest",
         "embeddable": false,
         "shot": null,
-        "checkedAt": "2026-12-21T03:10:21.154Z"
+        "checkedAt": "2026-12-22T04:54:00.418Z"
       },
       "stars": 0,
       "private": false
@@ -460,7 +486,7 @@
         "url": "https://rent-pilot-nine.vercel.app",
         "embeddable": false,
         "shot": null,
-        "checkedAt": "2026-12-21T03:10:22.245Z"
+        "checkedAt": "2026-12-22T04:54:01.765Z"
       },
       "stars": 0,
       "private": false
@@ -491,7 +517,7 @@
         "url": "https://temporary-repo-pi.vercel.app",
         "embeddable": true,
         "shot": null,
-        "checkedAt": "2026-12-21T03:10:22.351Z"
+        "checkedAt": "2026-12-22T04:54:02.001Z"
       },
       "stars": 0,
       "private": false
